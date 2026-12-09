@@ -1,20 +1,20 @@
 {
-  "name": "flask_assets",
-  "package": "Flask-Assets",
-  "version": "1.0.0",
-  "title": "مكتبة flask_assets — مكتبة flask_assets للغة APL للغة APL",
-  "description": "مكتبة flask_assets للغة APL. كلمات عربية للغة APL تلف حزمة flask_assets.",
-  "entry": "flask_assets_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "Flask-Assets"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flask_assets"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flask_assets"
+ "name": "flask_assets",
+ "package": "Flask-Assets",
+ "version": "1.0.0",
+ "title": "مكتبة flask_assets للغة APL",
+ "description": "مكتبة flask_assets للغة APL. كلمات عربية للغة APL تلف حزمة flask_assets.",
+ "entry": "flask_assets_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "Flask-Assets"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flask_assets"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flask_assets"
 }
