@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة flask_assets للغة APL
 
 مكتبة flask_assets للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flask_assets`.
